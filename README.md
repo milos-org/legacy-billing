@@ -1,2 +1,3 @@
-# legacy-billing
-Legacy billing jobs (demo)
+# Legacy Billing
+
+Nightly billing jobs, still on the old stack.
